@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "colorgame",
+  "version": "1.0.0",
+  "name": "Stand On The Color",
+  "description": "Stand on a block with the chosen color or fall into the void.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.colorgame.ColorGame"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
